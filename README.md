@@ -16,6 +16,8 @@ Regulated Payment Institutions in Ireland face overlapping supervisory scrutiny 
 4. **Audit-Ready Supervisory Telemetry:** All 12 Excel workbooks include executive dashboards driven by live formulas (`COUNTIFS`, `AVERAGE`, automated SLA countdowns, and RAG conditional formatting).
 
 ---
+# title
+> **For Directors & Board Sponsors:** Start with [`EXECUTIVE_BRIEF.md`](EXECUTIVE_BRIEF.md) for the 2-minute strategic posture, decision gates, and escalation boundaries.
 
 ## Repository Structure
 
@@ -65,9 +67,10 @@ Regulated Payment Institutions in Ireland face overlapping supervisory scrutiny 
 
 ## How to Use This Repository
 
-1. **Start with [`index.md`](index.md)** for the master cross-pillar integration architecture, CBI supervisory inspection mapping, and `IAF/SEAR` Three Lines of Defence accountability matrix.
-2. **Open any Pillar folder (`pillar-01` through `pillar-06`)** to read its step-by-step operating workflow, RACI table, and target KPIs in `README.md`.
-3. **Download and inspect the companion `.xlsx` workbooks** in Excel or LibreOffice to review the live dashboards, RAG conditional formatting, and supervisory tracking registers.
+1.  **Directors & Sponsors:** Start with [`EXECUTIVE_BRIEF.md`](EXECUTIVE_BRIEF.md) for posture, decision gates, and escalation triggers.
+2. **Start with [`index.md`](index.md)** for the master cross-pillar integration architecture, CBI supervisory inspection mapping, and `IAF/SEAR` Three Lines of Defence accountability matrix.
+3. **Open any Pillar folder (`pillar-01` through `pillar-06`)** to read its step-by-step operating workflow, RACI table, and target KPIs in `README.md`.
+4. **Download and inspect the companion `.xlsx` workbooks** in Excel or LibreOffice to review the live dashboards, RAG conditional formatting, and supervisory tracking registers.**Start with [`index.md`](index.md)** for the master cross-pillar integration architecture, CBI supervisory inspection mapping, and `IAF/SEAR` Three Lines of Defence accountability matrix.
 
 ---
 
