@@ -16,7 +16,7 @@ Regulated Payment Institutions in Ireland face overlapping supervisory scrutiny 
 4. **Audit-Ready Supervisory Telemetry:** All 12 Excel workbooks include executive dashboards driven by live formulas (`COUNTIFS`, `AVERAGE`, automated SLA countdowns, and RAG conditional formatting).
 
 ---
-# title
+# Note for Directors Execs
 > **For Directors & Board Sponsors:** Start with [`EXECUTIVE_BRIEF.md`](EXECUTIVE_BRIEF.md) for the 2-minute strategic posture, decision gates, and escalation boundaries.
 
 ## Repository Structure
