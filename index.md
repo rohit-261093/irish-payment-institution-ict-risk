@@ -5,6 +5,8 @@ title: Irish Regulated Payment Institution (PI/EMI) — 6-Pillar ICT Risk, Opera
 # Irish Regulated Payment Institution (PI/EMI)
 ### 6-Pillar Operational Resilience, ICT Risk & EU AI Act Operating System
 
+> **Executive View:** Looking for the concise, non-technical summary? Read [`EXECUTIVE_BRIEF.md`](EXECUTIVE_BRIEF.md) first (30-second posture & decision gates).
+
 An operator-first governance and execution blueprint demonstrating how a **Central Bank of Ireland (CBI)–authorised Payment Institution** operationalises **DORA (Regulation (EU) 2022/2554, Chapters II–V)**, **CBI Cross-Industry Operational Resilience & Outsourcing Guidance**, **CBI Individual Accountability Framework (IAF/SEAR)**, and the **EU AI Act (Regulation (EU) 2024/1689) / Ireland's Regulation of Artificial Intelligence Act 2026** across real-time SEPA Instant, card acquiring, and cross-border payment rails.
 
 Built from a **Head of Security / Head of ICT & InfoSec Risk** perspective, this repository moves beyond static policy statements. Each pillar pairs a **plain-English operating guide (`README.md`)**—defining end-to-end workflows, hard engineering and contractual decision gates, RACI accountability, and target KPIs—with **12 formula-driven Excel registers (`.xlsx`)** ready for Board Risk Committee reporting, internal audit challenge, and CBI supervisory inspections.
